@@ -1,0 +1,37 @@
+{
+  "name": "todo-app-fullstack",
+  "version": "1.0.0",
+  "description": "A modern full-stack Todo application with Django REST API and React frontend",
+  "scripts": {
+    "install-backend": "cd backend && pip install -r requirements.txt",
+    "install-frontend": "cd backend/frontend && npm install",
+    "setup": "npm run install-backend && npm run install-frontend",
+    "dev:backend": "cd backend && python manage.py runserver",
+    "dev:frontend": "cd backend/frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "migrate": "cd backend && python manage.py migrate",
+    "makemigrations": "cd backend && python manage.py makemigrations",
+    "createsuperuser": "cd backend && python manage.py createsuperuser",
+    "collectstatic": "cd backend && python manage.py collectstatic --noinput",
+    "build:frontend": "cd backend/frontend && npm run build",
+    "test:backend": "cd backend && python manage.py test",
+    "test:frontend": "cd backend/frontend && npm run test",
+    "lint:frontend": "cd backend/frontend && npm run lint"
+  },
+  "keywords": [
+    "django",
+    "react",
+    "rest-api",
+    "todo-app",
+    "full-stack"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/todo-app-fullstack.git"
+  }
+}
